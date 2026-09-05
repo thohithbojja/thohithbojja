@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Thohith 👋
 
-<!--
-**thohithbojja/thohithbojja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year B.Tech CSE student at IIT Mandi (Batch of 2030)
 
-Here are some ideas to get you started:
+## About Me
+- 💻 Learning Python and building small projects to strengthen my fundamentals
+- ➗ Studying Elementary Number Theory (Burton), OOP 
+- 🌱 New to Git/GitHub — documenting my learning journey here
+- 🎯 Long-term goal: become a strong software engineer, learning step by step
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I'm Working On
+🔍 Exploring primality testing — currently implemented basic trial division using the 6k±1 optimization, planning to explore advanced tests like Miller-Rabin next
+
+- **Languages:** Python (learning)
+- **Tools:** PyCharm, VS Code, Git & GitHub
+
+## Let's Connect
+- 📫 Feel free to reach out or check out my repositories!
+
+---
+*This profile is a work in progress — updating as I learn more!*
