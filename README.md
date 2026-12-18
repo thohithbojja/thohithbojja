@@ -1,4 +1,4 @@
-# Hi, I'm Thohith 👋
+# Hi, I'm Thohith Bojja 👋
 
 🎓 First-year B.Tech CSE student at IIT Mandi (Batch of 2030)
 
